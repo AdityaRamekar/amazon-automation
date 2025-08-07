@@ -1081,3 +1081,25 @@ org.eclipse.core.runtime.CoreException: Could not resolve artifact com.google.gu
 2025-08-03 23:41:04,420 [Worker-24: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
 2025-08-03 23:41:04,421 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\test\resources
 2025-08-06 22:15:35,145 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2025-08-07 22:48:14,397 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2025-08-07 22:51:24,893 [main] INFO  o.e.m.jdt.internal.UnitTestSupport - Updating LoginTest, ... from maven configuration
+2025-08-07 22:51:26,908 [Worker-18: Launching LoginTest, ...] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:51:26,909 [Worker-18: Launching LoginTest, ...] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\main\resources
+2025-08-07 22:51:26,914 [Worker-18: Launching LoginTest, ...] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:51:26,915 [Worker-18: Launching LoginTest, ...] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\test\resources
+2025-08-07 22:52:07,046 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:52:07,047 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\main\resources
+2025-08-07 22:52:07,049 [Worker-18: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:52:07,049 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\test\resources
+2025-08-07 22:52:21,158 [Worker-23: Launching LoginTest, ...] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:52:21,159 [Worker-23: Launching LoginTest, ...] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\main\resources
+2025-08-07 22:52:21,163 [Worker-23: Launching LoginTest, ...] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:52:21,165 [Worker-23: Launching LoginTest, ...] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\test\resources
+2025-08-07 22:52:32,319 [Worker-20: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:52:32,320 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\main\resources
+2025-08-07 22:52:32,325 [Worker-20: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:52:32,325 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\test\resources
+2025-08-07 22:53:34,957 [Worker-20: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:53:34,957 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\main\resources
+2025-08-07 22:53:34,960 [Worker-20: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2025-08-07 22:53:34,960 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\AmazonAutomation\Code\AmazonAutomationProject\src\test\resources
