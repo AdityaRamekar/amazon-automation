@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-27T13:08:21 IST" name="Default suite" finished-at="2026-11-27T13:09:25 IST" duration-ms="63512">
+    <groups>
+    </groups>
+    <test started-at="2026-11-27T13:08:21 IST" name="Default test" finished-at="2026-11-27T13:09:25 IST" duration-ms="63512">
+      <class name="tests.SearchProductsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SearchProductsTest@d737b89]" started-at="2026-11-27T13:08:21 IST" name="setUp" finished-at="2026-11-27T13:08:32 IST" duration-ms="11094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="UserName_Password()[pri:0, instance:tests.SearchProductsTest@d737b89]" started-at="2026-11-27T13:08:32 IST" name="UserName_Password" finished-at="2026-11-27T13:09:24 IST" duration-ms="52029" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UserName_Password -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SearchProductsTest@d737b89]" started-at="2026-11-27T13:09:24 IST" name="tearDown" finished-at="2026-11-27T13:09:25 IST" duration-ms="322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SearchProductsTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
